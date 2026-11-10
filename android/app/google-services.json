@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "799779386282",
+    "firebase_url": "https://zustand-storage-40142-default-rtdb.firebaseio.com",
+    "project_id": "zustand-storage-40142",
+    "storage_bucket": "zustand-storage-40142.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:799779386282:android:5634f4bd1948ff4978f1d3",
+        "android_client_info": {
+          "package_name": "com.umlmodeller.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUvBA3rMMc4Kh62U7X2-6KkymEEfqLM3M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
